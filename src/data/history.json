@@ -1,0 +1,25 @@
+[
+  {
+    "role": "Editor",
+    "experiences": [
+      "In high school I was on the creative media and video editing team in a school organization"
+    ],
+    "imageSrc": "skills/filmora.png"
+  },
+
+  {
+    "role": "Designer",
+    "experiences": [
+      "In 2016 I became a journalism and media staff member at a Bali provincial foundation"
+    ],
+    "imageSrc": "skills/figma.png"
+  },
+
+  {
+    "role": "School",
+    "experiences": [
+      "Successfully graduated as a diploma from an information systems vocational school"
+    ],
+    "imageSrc": "skills/html.png"
+  }
+]

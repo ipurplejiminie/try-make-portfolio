@@ -1,0 +1,14 @@
+:root{
+  /* color */
+  --color-text: #fff;
+  --color-bg: #FE759E;
+  --color-primary:#F86387;
+  --color-secondary:#DD5C9A;
+  --color-box:rgba(217, 217, 217, 0.00);
+  --color-dark:rgba(236, 69, 129, 0.79);
+  /* Fonts */
+
+  --font-robot:"Roboto";
+  --font-urba: "Urbanist";
+}
+
